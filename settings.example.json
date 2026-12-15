@@ -1,0 +1,11 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "cliproxy",
+  "defaultModel": "gemini-4-neon",
+  "defaultThinkingLevel": "high",
+  "notices": {
+    "cacheMisses": true
+  },
+  "steeringMode": "all",
+  "defaultProjectTrust": "always"
+}
